@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yunhaer.com/loan-switch-calc/sitemap.xml
