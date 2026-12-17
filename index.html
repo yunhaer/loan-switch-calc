@@ -1066,11 +1066,12 @@
       return oldS.totalInterest - s.totalInterest >= costs;
     };
     if (!ok(0)) return null;
-    for (var i = 0; i < 60; i++) {
+    /* ok(r)는 r에 대해 단조감소하므로, 조건을 만족하는 가장 큰 금리를 찾는다 */
+    for (var i = 0; i < 80; i++) {
       var mid = (lo + hi) / 2;
-      if (ok(mid)) hi = mid; else lo = mid;
+      if (ok(mid)) lo = mid; else hi = mid;
     }
-    return hi;
+    return lo;
   }
   /* CORE:END */
 
